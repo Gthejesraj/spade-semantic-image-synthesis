@@ -1,0 +1,17 @@
+.DS_Store
+.ipynb_checkpoints/
+__pycache__/
+*.pyc
+.venv/
+venv/
+env/
+seg2photo_data/
+checkpoints/
+samples/
+generated_images/
+submission.zip
+*.pt
+*.pth
+*.bin
+*.zip
+wandb/
